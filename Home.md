@@ -1,7 +1,7 @@
 ### this interface used for connect to redis and implement in redis project
 
 ### Requirements
-The library works with Java 8+, cost framework 1.0.1+
+The library works with Java 8+, ladder framework 1.0.1+
 
 ## [FrameWork](https://github.com/nimamoosavi/core/wiki)
 
