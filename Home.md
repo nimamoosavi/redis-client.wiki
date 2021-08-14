@@ -1,9 +1,9 @@
 ### this interface used for connect to redis and implement in redis project
 
 ### Requirements
-The library works with Java 8+, ladder framework 1.0.1+
+The library works with Java 8+, ladder Core 1.0.1+
 
-## [FrameWork](https://github.com/nimamoosavi/core/wiki)
+## [Core](https://github.com/nimamoosavi/core/wiki)
 
 ## Structure
 this project implement redis command line interface and you can connect to redis server with this project
